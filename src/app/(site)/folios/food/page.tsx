@@ -128,7 +128,7 @@ export default function TravelPage() {
         </h1>
         <Link href='/folios'>← Go back</Link>
       </div>
-      <div className='flex flex-col items-center gap-5'>
+      <div className='flex w-full min-w-0 flex-col gap-5 md:flex-1'>
         <GalleryImage src={Image01} alt='Image 1' images={images} />
         <GalleryImage src={Image02} alt='Image 2' images={images} />
         <GalleryImage src={Image03} alt='Image 3' images={images} />
@@ -157,7 +157,7 @@ export default function TravelPage() {
         <GalleryImage src={Image26} alt='Image 26' images={images} />
         <GalleryImage src={Image27} alt='Image 27' images={images} />
       </div>
-      <div className='flex flex-col items-center gap-5'>
+      <div className='flex w-full min-w-0 flex-col gap-5 md:flex-1'>
         <GalleryImage src={Image28} alt='Image 28' images={images} />
         <GalleryImage src={Image30} alt='Image 30' images={images} />
         <GalleryImage src={Image31} alt='Image 31' images={images} />
